@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>MCP Apps Host Probe</title>
+</head>
+<body>
+  <main class="main">
+    <header class="head">
+      <div>
+        <h1>MCP Apps host probe</h1>
+        <p class="sub" id="host-line">Connecting to host…</p>
+      </div>
+      <div class="summary" id="summary"></div>
+    </header>
+
+    <section>
+      <h2>Automatic checks</h2>
+      <table class="checks" id="auto-table">
+        <thead><tr><th>Check</th><th>Result</th><th>Detail</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Manual checks</h2>
+      <p class="hint">These change what you see, so they run only when you click. Each result is added to the report.</p>
+      <div class="buttons">
+        <button data-manual="manual.fullscreen">Request fullscreen</button>
+        <button data-manual="manual.pip">Request picture-in-picture</button>
+        <button data-manual="manual.inline">Back to inline</button>
+        <button data-manual="manual.openLink">Open a link</button>
+        <button data-manual="manual.downloadFile">Download a file</button>
+        <button data-manual="manual.sendMessage">Send a chat message</button>
+      </div>
+      <table class="checks" id="manual-table">
+        <thead><tr><th>Check</th><th>Result</th><th>Detail</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Report</h2>
+      <p class="hint">Copy this JSON into <code>results/</code> in the compatibility repo, one file per host.</p>
+      <div class="buttons">
+        <button id="copy-btn">Copy report</button>
+        <button id="download-btn">Download report</button>
+        <span class="hint" id="copy-status"></span>
+      </div>
+      <textarea id="report" readonly spellcheck="false"></textarea>
+    </section>
+
+    <div class="csp-probes" aria-hidden="true">
+      <img id="img-declared" alt="">
+      <img id="img-undeclared" alt="">
+    </div>
+  </main>
+  <script type="module" src="/src/probe.ts"></script>
+</body>
+</html>

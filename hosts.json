@@ -1,0 +1,8 @@
+[
+  { "id": "claude-web", "name": "Claude", "sub": "web" },
+  { "id": "claude-desktop", "name": "Claude", "sub": "desktop app" },
+  { "id": "chatgpt", "name": "ChatGPT", "sub": "web" },
+  { "id": "vscode", "name": "VS Code", "sub": "GitHub Copilot" },
+  { "id": "goose", "name": "Goose", "sub": "desktop" },
+  { "id": "basic-host", "name": "basic-host", "sub": "SDK reference host" }
+]

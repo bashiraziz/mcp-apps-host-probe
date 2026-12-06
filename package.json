@@ -1,0 +1,37 @@
+{
+  "name": "mcp-apps-host-compat",
+  "version": "0.1.0",
+  "description": "MCP Apps host compatibility: probe app and results page",
+  "scripts": {
+    "build": "cross-env INPUT=probe.html vite build && node scripts/inline-probe.mjs && node scripts/build-site.mjs && tsc --noEmit",
+    "serve": "tsx main.ts",
+    "start": "npm run build && tsx main.ts",
+    "stdio": "tsx main.ts --stdio",
+    "dev": "npm start"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@modelcontextprotocol/express": "^2.0.2",
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "@modelcontextprotocol/node": "^2.1.2",
+    "@modelcontextprotocol/server": "^2.4.0",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "cross-env": "^10.1.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.1",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

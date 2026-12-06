@@ -1,0 +1,33 @@
+[
+  { "id": "render", "group": "Basics", "label": "Renders the app UI", "how": "The probe UI loaded and connected. If a host only shows the tool's text, there is no report to file: record it by hand as fail." },
+  { "id": "handshake", "group": "Basics", "label": "Identifies itself", "how": "Host sent a name and version in the ui/initialize response." },
+  { "id": "evt.toolInput", "group": "Basics", "label": "Sends tool input to the UI", "how": "ontoolinput fired within 5 seconds of connecting." },
+  { "id": "evt.toolResult", "group": "Basics", "label": "Sends tool result to the UI", "how": "ontoolresult fired with structuredContent within 5 seconds." },
+
+  { "id": "ctx.theme", "group": "Host context", "label": "Theme (light/dark)", "how": "hostContext.theme is set." },
+  { "id": "ctx.styles", "group": "Host context", "label": "Style variables", "how": "hostContext.styles.variables has at least one CSS variable." },
+  { "id": "ctx.fonts", "group": "Host context", "label": "Host fonts", "how": "hostContext.styles.css.fonts is provided." },
+  { "id": "ctx.displayMode", "group": "Host context", "label": "Current display mode", "how": "hostContext.displayMode is set." },
+  { "id": "ctx.availableDisplayModes", "group": "Host context", "label": "Available display modes", "how": "hostContext.availableDisplayModes lists the modes. Detail shows which." },
+  { "id": "ctx.containerDimensions", "group": "Host context", "label": "Container dimensions", "how": "hostContext.containerDimensions is set." },
+  { "id": "ctx.locale", "group": "Host context", "label": "Locale and time zone", "how": "hostContext.locale and timeZone are set (partial if only one)." },
+  { "id": "ctx.platform", "group": "Host context", "label": "Platform and device", "how": "hostContext.platform is set; detail includes touch/hover if given." },
+  { "id": "ctx.safeAreaInsets", "group": "Host context", "label": "Safe area insets", "how": "hostContext.safeAreaInsets is set (mostly relevant on mobile)." },
+
+  { "id": "call.appOnlyTool", "group": "Talking to the server", "label": "App-only tool call", "how": "callServerTool on probe_ping (visibility: [\"app\"]) returned structuredContent." },
+  { "id": "call.readResource", "group": "Talking to the server", "label": "Read a server resource", "how": "readServerResource returned the sample text resource." },
+  { "id": "call.updateModelContext", "group": "Talking to the server", "label": "Update model context", "how": "updateModelContext resolved without error." },
+  { "id": "call.sendLog", "group": "Talking to the server", "label": "Send log messages", "how": "Host advertises logging and sendLog did not throw." },
+
+  { "id": "csp.declaredImage", "group": "Security and network", "label": "Loads images from a declared domain", "how": "An image from the domain in _meta.ui.csp.resourceDomains loaded." },
+  { "id": "csp.undeclaredImage", "group": "Security and network", "label": "Blocks images from undeclared domains", "how": "An image from a domain not in the CSP was blocked. Pass means blocked." },
+  { "id": "csp.declaredFetch", "group": "Security and network", "label": "Allows fetch to a declared domain", "how": "fetch() to the domain in connectDomains succeeded." },
+  { "id": "env.localStorage", "group": "Security and network", "label": "localStorage available", "how": "Writing and reading localStorage worked inside the iframe." },
+
+  { "id": "manual.fullscreen", "group": "Manual", "label": "Fullscreen", "how": "requestDisplayMode('fullscreen') returned mode fullscreen." },
+  { "id": "manual.pip", "group": "Manual", "label": "Picture-in-picture", "how": "requestDisplayMode('pip') returned mode pip." },
+  { "id": "manual.inline", "group": "Manual", "label": "Return to inline", "how": "requestDisplayMode('inline') returned mode inline." },
+  { "id": "manual.openLink", "group": "Manual", "label": "Open external link", "how": "openLink resolved without isError." },
+  { "id": "manual.downloadFile", "group": "Manual", "label": "Download a file", "how": "downloadFile resolved without isError." },
+  { "id": "manual.sendMessage", "group": "Manual", "label": "Send a chat message", "how": "sendMessage resolved without isError." }
+]

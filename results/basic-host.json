@@ -1,0 +1,132 @@
+{
+  "probeVersion": "0.1.0",
+  "testedAt": "2026-12-06T01:38:46.616Z",
+  "label": "basic-host reference (Chromium, headless)",
+  "host": {
+    "name": "MCP Apps Host",
+    "version": "1.0.0"
+  },
+  "browserUserAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.88 Safari/537.36",
+  "hostCapabilities": {
+    "openLinks": {},
+    "serverTools": {
+      "listChanged": true
+    },
+    "serverResources": {
+      "listChanged": true
+    },
+    "updateModelContext": {
+      "text": {}
+    }
+  },
+  "results": {
+    "render": {
+      "status": "pass",
+      "detail": "UI loaded and connected"
+    },
+    "handshake": {
+      "status": "pass",
+      "detail": "MCP Apps Host 1.0.0"
+    },
+    "ctx.theme": {
+      "status": "pass",
+      "detail": "light"
+    },
+    "ctx.styles": {
+      "status": "pass",
+      "detail": "76 variables"
+    },
+    "ctx.fonts": {
+      "status": "na",
+      "detail": "not provided"
+    },
+    "ctx.displayMode": {
+      "status": "pass",
+      "detail": "inline"
+    },
+    "ctx.availableDisplayModes": {
+      "status": "pass",
+      "detail": "inline, fullscreen"
+    },
+    "ctx.containerDimensions": {
+      "status": "pass",
+      "detail": "{\"maxHeight\":6000}"
+    },
+    "ctx.locale": {
+      "status": "na",
+      "detail": "not provided"
+    },
+    "ctx.platform": {
+      "status": "pass",
+      "detail": "web"
+    },
+    "ctx.safeAreaInsets": {
+      "status": "na",
+      "detail": "not provided"
+    },
+    "evt.toolInput": {
+      "status": "pass",
+      "detail": "received"
+    },
+    "evt.toolResult": {
+      "status": "pass",
+      "detail": "received with structuredContent"
+    },
+    "call.appOnlyTool": {
+      "status": "pass",
+      "detail": "round trip 39 ms"
+    },
+    "call.readResource": {
+      "status": "pass",
+      "detail": "sample resource read"
+    },
+    "call.updateModelContext": {
+      "status": "pass",
+      "detail": "advertised and worked"
+    },
+    "call.sendLog": {
+      "status": "na",
+      "detail": "host does not advertise logging"
+    },
+    "csp.declaredImage": {
+      "status": "inconclusive",
+      "detail": "failed without a CSP violation (network problem?); retest"
+    },
+    "csp.undeclaredImage": {
+      "status": "pass",
+      "detail": "blocked by CSP (img-src)"
+    },
+    "csp.declaredFetch": {
+      "status": "inconclusive",
+      "detail": "Failed to fetch, no CSP violation (network problem?); retest"
+    },
+    "env.localStorage": {
+      "status": "pass",
+      "detail": "read and write worked"
+    },
+    "manual.fullscreen": {
+      "status": "pass",
+      "detail": "now fullscreen"
+    },
+    "manual.inline": {
+      "status": "pass",
+      "detail": "now inline"
+    },
+    "manual.pip": {
+      "status": "na",
+      "detail": "host kept inline (not advertised by host)"
+    },
+    "manual.openLink": {
+      "status": "pass",
+      "detail": "opened"
+    },
+    "manual.sendMessage": {
+      "status": "pass",
+      "detail": "sent (not advertised by host)"
+    },
+    "manual.downloadFile": {
+      "status": "na",
+      "detail": "Method not found (not advertised by host)"
+    }
+  }
+}
