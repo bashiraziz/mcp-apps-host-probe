@@ -1,0 +1,148 @@
+{
+  "probeVersion": "0.1.0",
+  "testedAt": "2026-12-06T15:11:40.031Z",
+  "label": "Claude web, Chrome, Windows",
+  "host": {
+    "name": "Claude",
+    "version": "1.0.0"
+  },
+  "browserUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "hostCapabilities": {
+    "openLinks": {},
+    "downloadFile": {},
+    "serverTools": {
+      "listChanged": true
+    },
+    "serverResources": {
+      "listChanged": true
+    },
+    "logging": {},
+    "sandbox": {
+      "csp": {
+        "connectDomains": [
+          "https://tile.openstreetmap.org"
+        ],
+        "resourceDomains": [
+          "https://tile.openstreetmap.org"
+        ]
+      }
+    },
+    "updateModelContext": {
+      "text": {},
+      "image": {}
+    },
+    "message": {
+      "text": {}
+    }
+  },
+  "results": {
+    "render": {
+      "status": "pass",
+      "detail": "UI loaded and connected"
+    },
+    "handshake": {
+      "status": "pass",
+      "detail": "Claude 1.0.0"
+    },
+    "ctx.theme": {
+      "status": "pass",
+      "detail": "dark"
+    },
+    "ctx.styles": {
+      "status": "pass",
+      "detail": "76 variables"
+    },
+    "ctx.fonts": {
+      "status": "pass",
+      "detail": "provided"
+    },
+    "ctx.displayMode": {
+      "status": "pass",
+      "detail": "inline"
+    },
+    "ctx.availableDisplayModes": {
+      "status": "pass",
+      "detail": "inline, fullscreen"
+    },
+    "ctx.containerDimensions": {
+      "status": "pass",
+      "detail": "{\"maxHeight\":5000,\"width\":736}"
+    },
+    "ctx.locale": {
+      "status": "pass",
+      "detail": "en-US, America/New_York"
+    },
+    "ctx.platform": {
+      "status": "pass",
+      "detail": "web (touch: false, hover: true)"
+    },
+    "ctx.safeAreaInsets": {
+      "status": "pass",
+      "detail": "{\"top\":0,\"right\":0,\"bottom\":0,\"left\":0}"
+    },
+    "evt.toolInput": {
+      "status": "pass",
+      "detail": "received"
+    },
+    "evt.toolResult": {
+      "status": "pass",
+      "detail": "received with structuredContent"
+    },
+    "csp.declaredImage": {
+      "status": "pass",
+      "detail": "loaded"
+    },
+    "csp.undeclaredImage": {
+      "status": "pass",
+      "detail": "blocked by CSP (img-src)"
+    },
+    "call.appOnlyTool": {
+      "status": "pass",
+      "detail": "round trip 321 ms"
+    },
+    "csp.declaredFetch": {
+      "status": "pass",
+      "detail": "HTTP 200"
+    },
+    "env.localStorage": {
+      "status": "pass",
+      "detail": "read and write worked"
+    },
+    "call.readResource": {
+      "status": "pass",
+      "detail": "sample resource read"
+    },
+    "call.updateModelContext": {
+      "status": "pass",
+      "detail": "advertised and worked"
+    },
+    "call.sendLog": {
+      "status": "pass",
+      "detail": "sent"
+    },
+    "manual.fullscreen": {
+      "status": "pass",
+      "detail": "now fullscreen"
+    },
+    "manual.pip": {
+      "status": "na",
+      "detail": "host kept inline (not advertised by host)"
+    },
+    "manual.inline": {
+      "status": "pass",
+      "detail": "now inline"
+    },
+    "manual.openLink": {
+      "status": "pass",
+      "detail": "opened"
+    },
+    "manual.downloadFile": {
+      "status": "pass",
+      "detail": "download offered"
+    },
+    "manual.sendMessage": {
+      "status": "pass",
+      "detail": "sent"
+    }
+  }
+}
